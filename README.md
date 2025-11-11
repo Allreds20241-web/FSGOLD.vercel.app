@@ -1,1 +1,14 @@
-# FSGOLD.vercel.app
+# FSGOLD.vercel.app<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My HTML Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Awesome Game!</h1>
+    <canvas id="gameCanvas"></canvas>
+    <script src="game.js"></script>
+</body>
+</html>
